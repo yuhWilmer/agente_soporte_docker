@@ -1,0 +1,9 @@
+# Archivos locales de configuración y secretos excluidos de Git
+.env
+token.env
+client_secrets.json
+authorized_user.json
+__pycache__/
+*.pyc
+*.pdf
+agente-soporte-info/

@@ -1,0 +1,10 @@
+# Archivos confidenciales y temporales que no deben enviarse al contexto de Docker
+.env
+token.env
+client_secrets.json
+authorized_user.json
+.git
+__pycache__/
+*.pyc
+*.pdf
+agente-soporte-info/
